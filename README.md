@@ -26,6 +26,7 @@ A real-world football transfer valuation and deal-grading web application. Desig
 
 ---
 
+
 ## 🚀 Overview & Key Features
 
 * **Minimal 4-Field Input**: Requires only the Player Name, Selling Club, Buying Club, and Transfer Sum (£ Millions). All underlying scouting metrics are resolved automatically in the background.
