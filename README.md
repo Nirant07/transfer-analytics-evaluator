@@ -1,3 +1,4 @@
+
 # ⚽ Global Transfer Analytics & Deal Evaluator
 
 ![React](https://img.shields.io/badge/React-18.3-61DAFB?style=for-the-badge&logo=react&logoColor=black)
