@@ -29,6 +29,7 @@ A real-world football transfer valuation and deal-grading web application. Desig
 
 ## 🚀 Overview & Key Features
 
+
 * **Minimal 4-Field Input**: Requires only the Player Name, Selling Club, Buying Club, and Transfer Sum (£ Millions). All underlying scouting metrics are resolved automatically in the background.
 * **Broadcast-Style Evaluation Card**: Displays a glowing shield grade (`A` through `F`), verdict banner (`EXCELLENT DEAL`, `GOOD DEAL`, `FAIR DEAL`, `POOR DEAL`, `TERRIBLE DEAL`), Transfer Sum, Calculated Market Value, and Best Possible Deal floor alongside an official player cutout render.
 * **Automated Scouting Report Breakdown**: Reveals the player's **Current Ability (CA)**, **Potential Ability (PA)**, **Age**, **Position**, and a bulleted list of every market modifier that inflated or discounted the deal.
