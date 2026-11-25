@@ -35,6 +35,7 @@ A real-world football transfer valuation and deal-grading web application. Desig
 * **Automated Scouting Report Breakdown**: Reveals the player's **Current Ability (CA)**, **Potential Ability (PA)**, **Age**, **Position**, and a bulleted list of every market modifier that inflated or discounted the deal.
 * **Multi-Tier Live Data Resolution**: Combines **TheSportsDB API** for official transparent player cutouts and biographical data, **Live Web-Grounded Scouting Analytics** for real-time ability metrics, and a built-in **Verified Global Scouting Database** for instant lookups.
 
+
 ---
 
 ## 🧮 How the Valuation Algorithm Works
