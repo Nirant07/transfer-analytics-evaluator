@@ -72,6 +72,7 @@ Transfer fees are heavily influenced by the financial power and coefficient of t
 * **Loan-to-Buy Eligibility ($\frac{\text{PA}}{\text{CA}} \ge 1.05$)**: Young players with at least $5\%$ potential headroom qualify for structured loan-to-buy deals where covering a higher wage share yields a **$\sim 5\%$ permanent transfer discount**.
 * **Positional Hoarding & Squad Surplus Discount**: Major clubs that stockpile players in the same position (e.g., Center Backs or Central Midfielders at deep-squad giants) are willing to offload surplus talent at a **$15\%$ to $20\%$ discount** to rebalance their roster. This defines the **Best Possible Deal** target floor.
 
+
 ---
 
 ## 🏆 Deal Grading Scale (A–F)
