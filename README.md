@@ -88,6 +88,7 @@ Once **Player Market Value** and **Best Possible Deal** are computed, your input
 | **D** | `POOR DEAL` | Significant overpayment ($1.16\times\text{ to }1.35\times$ Market Value) | Amber Orange (`#FFA500`) |
 | **F** | `TERRIBLE DEAL` | Severe overpayment ($> 1.35\times$ Market Value) | Crimson Red (`#FF0000`) |
 
+
 ---
 
 ## 🌐 Data Pipeline & Scouting Architecture
