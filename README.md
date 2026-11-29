@@ -93,6 +93,7 @@ Once **Player Market Value** and **Best Possible Deal** are computed, your input
 
 ## 🌐 Data Pipeline & Scouting Architecture
 
+
 When you click **Evaluate Deal**, the application executes a parallel lookup pipeline:
 
 1. **TheSportsDB Public API (`fetchTheSportsDB`)**:
