@@ -41,6 +41,7 @@ A real-world football transfer valuation and deal-grading web application. Desig
 
 ## 🧮 How the Valuation Algorithm Works
 
+
 Rather than generating random numbers, the valuation engine calculates a player's **Market Value** and **Best Possible Deal** using a multi-factor mathematical model inspired by real-world football analytics and algorithmic transfer systems:
 
 ### 1. Base Exponential Ability Curve
