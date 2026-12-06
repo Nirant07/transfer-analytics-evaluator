@@ -83,6 +83,7 @@ Transfer fees are heavily influenced by the financial power and coefficient of t
 
 ## 🏆 Deal Grading Scale (A–F)
 
+
 Once **Player Market Value** and **Best Possible Deal** are computed, your input **Transfer Sum** is graded:
 
 | Grade | Verdict Banner | Criteria | Color Theme |
