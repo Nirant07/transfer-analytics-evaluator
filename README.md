@@ -86,6 +86,7 @@ Transfer fees are heavily influenced by the financial power and coefficient of t
 
 Once **Player Market Value** and **Best Possible Deal** are computed, your input **Transfer Sum** is graded:
 
+
 | Grade | Verdict Banner | Criteria | Color Theme |
 | :---: | :--- | :--- | :--- |
 | **A** | `EXCELLENT DEAL` | Transfer Sum is at or near the **Best Possible Deal** floor ($\le 1.03\times$ Best Deal) | Neon Green (`#00FF00`) |
