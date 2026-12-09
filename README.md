@@ -113,6 +113,7 @@ When you click **Evaluate Deal**, the application executes a parallel lookup pip
    * If `VITE_GEMINI_API_KEY` is provided in your local `.env` file, the app queries live web-grounded scouting data for any unindexed player in world football.
    * If no API key is configured, the app seamlessly falls back to combining **TheSportsDB** biographical data with its **Club Coefficient & Age Curve Model** so the app works $100\%$ out-of-the-box.
 
+
 ---
 
 ## 🛠️ Tech Stack
