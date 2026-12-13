@@ -119,6 +119,7 @@ When you click **Evaluate Deal**, the application executes a parallel lookup pip
 
 ## 🛠️ Tech Stack
 
+
 * **Frontend Framework**: [React 18](https://react.dev/) (Functional Components & Hooks)
 * **Build Tool & Bundler**: [Vite 5](https://vitejs.dev/)
 * **Styling**: [Tailwind CSS 3.4](https://tailwindcss.com/) + Custom CSS Gradients & Masking
