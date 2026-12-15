@@ -104,6 +104,7 @@ Once **Player Market Value** and **Best Possible Deal** are computed, your input
 
 When you click **Evaluate Deal**, the application executes a parallel lookup pipeline:
 
+
 1. **TheSportsDB Public API (`fetchTheSportsDB`)**:
    * Requires **no API key**.
    * Fetches official transparent player cutout renders (`strCutout`), thumbnail portraits, exact birth year (to compute real-world age), position, and nationality.
