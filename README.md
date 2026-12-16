@@ -127,6 +127,7 @@ When you click **Evaluate Deal**, the application executes a parallel lookup pip
 * **Typography & Icons**: Google Fonts (`Oswald` & `Inter`) + [Lucide React](https://lucide.dev/)
 * **External Data API**: [TheSportsDB Free V1 API](https://www.thesportsdb.com/api.php)
 
+
 ---
 
 ## 📂 Project Structure
