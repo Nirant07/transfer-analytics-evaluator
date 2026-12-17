@@ -205,6 +205,7 @@ Open **`http://localhost:5173`** in your browser.
 You can deploy this repository to a live public link for free in under a minute:
 
 ### Deploy on Vercel (Recommended)
+
 1. Push your code to your GitHub repository (`Nirant07/transfer-analytics-evaluator`).
 2. Go to [Vercel](https://vercel.com/) and click **Add New Project**.
 3. Import your `transfer-analytics-evaluator` GitHub repository.
