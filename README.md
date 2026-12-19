@@ -186,6 +186,7 @@ VITE_GEMINI_API_KEY=your_actual_api_key
 *(Note: The app works immediately without this step using TheSportsDB and the built-in scouting engine.)*
 
 ### 5. Start the Development Server
+
 ```bash
 npm run dev
 ```
