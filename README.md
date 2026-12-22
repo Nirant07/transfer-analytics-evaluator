@@ -63,6 +63,7 @@ $$\text{Upside Ratio} = \frac{\text{PA}}{\text{CA}}$$
 * **Breakthrough Threshold ($\frac{\text{PA}}{\text{CA}} \ge 1.15$)**: When a player's potential ceiling is at least $15\%$ higher than their current rating (for example, an $18$-year-old with $74\text{ CA}$ and $86\text{ PA}$), their market worth spikes by **$+38\%$ to $+45\%$**.
 * **Development Headroom ($\text{PA} - \text{CA} \ge 5$)**: Applies a moderate growth premium for developing talent who have not yet reached their peak.
 
+
 ### 4. League Reputation & Selling Market Tax
 Transfer fees are heavily influenced by the financial power and coefficient of the selling club's league:
 * **Top-5 League Selling Premium ($\text{HIGH}$ Tier)**: Buying from clubs in the English Premier League, Spanish La Liga, or top European heavyweights inflates market value by **$+85\%$ to $+90\%$**.
