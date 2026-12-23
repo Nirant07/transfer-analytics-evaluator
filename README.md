@@ -206,6 +206,7 @@ Open **`http://localhost:5173`** in your browser.
 
 ## 🌍 Deployment
 
+
 You can deploy this repository to a live public link for free in under a minute:
 
 ### Deploy on Vercel (Recommended)
