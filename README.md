@@ -219,6 +219,7 @@ You can deploy this repository to a live public link for free in under a minute:
 5. *(Optional)* Add `VITE_GEMINI_API_KEY` under **Environment Variables** in the Vercel dashboard.
 6. Click **Deploy**.
 
+
 ---
 
 
