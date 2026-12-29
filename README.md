@@ -134,6 +134,7 @@ When you click **Evaluate Deal**, the application executes a parallel lookup pip
 
 ## 📂 Project Structure
 
+
 ```text
 transfer-analytics-evaluator/
 ├── index.html                 # Root HTML template
